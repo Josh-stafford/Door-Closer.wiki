@@ -4,4 +4,4 @@ As I have never done any interfacing with physical devices and / or electrical e
 
 ### Navigation
 * [Basic Mechanism](https://github.com/Josh-stafford/Door-Closer/wiki/The-Basic-Mechanism)
-* [Possible Issues] (https://github.com/Josh-stafford/Door-Closer/wiki/Possible-issues)
+* [Possible Issues](https://github.com/Josh-stafford/Door-Closer/wiki/Possible-issues)
