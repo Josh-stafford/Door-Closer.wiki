@@ -1,4 +1,10 @@
 <html>
+    <style>
+        #body{
+            font-family: Verdana;
+            text-decoration: none;
+        }
+    </style>
     <body>
         <h3>
             <a href="https://github.com/Josh-stafford/Door-Closer/wiki">Home</a>
