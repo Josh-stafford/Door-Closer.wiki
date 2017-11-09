@@ -1,0 +1,9 @@
+# Detecting the door opening
+In order to detect when the door is opened, a laser will be mounted on the door and an LDR will be mounted on the skirting board directly opposite the laser. When the door is closed, the laser will shine directly into the LDR and so the resistance will be high; the value of the LDR will be accessed using the gpiozero library. If / when the door is opened, the resistance will drop; the program will then wait a designated amount of time (10 seconds) and check the resistance of the LDR once more before closing the door - this is in order to prevent the machine from attempting to close a door that has already been closed after being opened.
+
+# Closing the door
+An arm will be mounted on the Nema 17 stepper motor which will have wheels mounted on the end of it. These wheels will run along a plastic plate on the back of the door in order to minimise friction. The motor will turn the arm which will push against the door and hopefully close it.
+
+# Possible issues
+* As the door is heavy (solid wood ~25kg), the motor will have to have a high acceleration in order to close the door as Force = mass * acceleration and the motor has a rather small mass.
+* I aim to have the motor on permanently and so cooling is going to play a large part in this. To solve this for the laser, it turns off every 55 seconds for 8 seconds in order to cool; this is increased from the duty cycle of the laser which is 60 seconds on, 5 seconds off to cool in order to increase the cooling effect. I may also acquire a heatsink for the laser. The motor also slowly increases in temperature so I need to find a method of cooling this subtly as the machine will be directly next to my bed.
