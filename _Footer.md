@@ -1,7 +1,7 @@
 <html>
     <body>
         <h1 style='text-align: center'>
-            RHUBARB
+            Automatic Door Closer - Josh Stafford
         </h1>
     </body>
 </html
