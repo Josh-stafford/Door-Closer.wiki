@@ -1,4 +1,4 @@
-# Door Closer wiki
+### Door Closer wiki
 
 This is a small project that I am working on in my spare time.
 
